@@ -1,4 +1,4 @@
-import OpenDartReader
+from opendartreader import OpenDartReader
 import pandas as pd
 
 # 1. API 키 설정 (메일로 받은 키를 꼭 넣어주세요)
